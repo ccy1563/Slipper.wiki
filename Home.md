@@ -1,6 +1,6 @@
 Welcome to the [Flashcard Wars]() wiki!
 
-+ [Background and Overview]()
++ [Background and Overview](https://github.com/ccy1563/Flashcard-Wars/wiki/Background-and-Overview)
 + [Functionality and MVP]()
 + [Technologies and Challenges]()
 + [Group Members and Work Breakdown]()

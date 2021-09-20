@@ -13,4 +13,4 @@
 
 # 4. User Profile
  * A user's profile should consist of flashcards created by the user
- * User's are able to categorize their flashcards according to their given tag.
+ * Users are able to categorize their flashcards according to their given tag.

@@ -12,4 +12,5 @@
  * Entire text should be visible to the user and marked as the user correctly types each word.
 
 # 4. User Profile
- * A user's profile should consist of flashcards created by the user and be able to categorize them according to their given tag.
+ * A user's profile should consist of flashcards created by the user
+ * User's are able to categorize their flashcards according to their given tag.

@@ -15,3 +15,6 @@
  * A user's profile should consist of flashcards created by the user
  * Users are able to categorize their flashcards according to their given tag.
  * Users are able to save flashcards created by other users and save it to their personal collection.
+
+# 5. Typing speed challenge against other people
+ * A user should be able to type against other people given a particular flashcard.

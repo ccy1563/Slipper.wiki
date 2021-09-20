@@ -4,12 +4,12 @@
 
 # Tuesday
   * Flashcard backend - Kevin, Chris
-  * User backend - Sunny
+  * User backend - Kevin, Chris
+  * Flashcard Listing - Sunny
 
 # Wednesday
-  * Flashcard Listing - Chris
   * User Profile Frontend - Sunny
-  * Other components - Kevin
+  * Other components - Kevin, Chris
 
 # Thursday
   * Anything that needs to be worked on - Sunny, Kevin, Chris

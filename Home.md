@@ -1,4 +1,4 @@
-Welcome to the [Flashcard Wars](https://ccy1563.github.io/Richardvania/) wiki!
+Welcome to the [Flashcard Wars]() wiki!
 
 + [Background and Overview](https://github.com/ccy1563/Flashcard-Wars/wiki/Background-and-Overview)
 + [Functionality and MVP](https://github.com/ccy1563/Flashcard-Wars/wiki/Functionality-and-MVP)
